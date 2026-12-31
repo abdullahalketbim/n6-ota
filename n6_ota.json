@@ -16,6 +16,13 @@
   },
   "wallpapers": [
     {
+      "id": "ota_nissan_n6_desert_frame_dark",
+      "titleAr": "نيسان N6 — برواز الصحراء الليلي (OTA)",
+      "titleEn": "Nissan N6 — Emirati Night Desert Frame (OTA)",
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/abdullahalketbim/n6-ota/main/wallpapers/nissan_n6_desert_frame_dark_2560x1440.jpg"
+    },
+    {
       "id": "ota_uae_falcon_dunes_dark",
       "titleAr": "الصقر الإماراتي — كثبان الليل (OTA)",
       "titleEn": "Emirati Falcon — Serene Night Dunes (OTA)",
