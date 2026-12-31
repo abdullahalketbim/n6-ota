@@ -16,6 +16,13 @@
   },
   "wallpapers": [
     {
+      "id": "ota_liwa_tal_moreeb_dark",
+      "titleAr": "تل مرعب — مهرجان ليوا (OTA)",
+      "titleEn": "Tal Moreeb — Liwa Festival Dark (OTA)",
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/abdullahalketbim/n6-ota/main/wallpapers/liwa_tal_moreeb_dark_2560x1440.jpg"
+    },
+    {
       "id": "ota_uae_mbz_abudhabi",
       "titleAr": "الإمارات — أفق أبوظبي (OTA)",
       "titleEn": "UAE — Abu Dhabi Skyline (OTA)",
