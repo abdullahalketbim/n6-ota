@@ -1,0 +1,41 @@
+{
+  "latestVersionCode": 3,
+  "latestVersionName": "1.2",
+  "apkUrl": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.2/N6-WallLauncher-v1.2.apk",
+  "releaseNotesAr": "ربط التحديث الهوائي الدائم بمستودع GitHub الرسمي (abdullahalketbim/n6-ota)",
+  "releaseNotesEn": "Connected permanent GitHub OTA hub (abdullahalketbim/n6-ota)",
+  "wallpapers": [
+    {
+      "id": "ota_uae_mbz_abudhabi",
+      "titleAr": "الإمارات — أفق أبوظبي (OTA)",
+      "titleEn": "UAE — Abu Dhabi Skyline (OTA)",
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/abdullahalketbim/n6-ota/main/wallpapers/uae_mbz_abudhabi_2560x1440.jpg"
+    },
+    {
+      "id": "ota_uae_mbz_prestige",
+      "titleAr": "الإمارات — الفخامة الحريرية (OTA)",
+      "titleEn": "UAE — Silk Prestige (OTA)",
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/abdullahalketbim/n6-ota/main/wallpapers/uae_mbz_prestige_2560x1440.jpg"
+    }
+  ],
+  "apps": [
+    {
+      "id": "n6_wall_launcher",
+      "name": "N6 WallLauncher",
+      "packageName": "com.abd.n6launcher",
+      "versionCode": 3,
+      "versionName": "1.2",
+      "apkUrl": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.2/N6-WallLauncher-v1.2.apk"
+    },
+    {
+      "id": "abd_n6_translator",
+      "name": "ABD N6 Translator",
+      "packageName": "com.abd.n6",
+      "versionCode": 29,
+      "versionName": "2.9",
+      "apkUrl": "https://github.com/abdullahalketbim/n6-ota/releases/download/abd-n6-v2.9/ABD-N6-v2.9.apk"
+    }
+  ]
+}
