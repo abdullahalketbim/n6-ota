@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 3,
-  "latestVersionName": "1.2",
-  "apkUrl": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.2/N6-WallLauncher-v1.2.apk",
-  "releaseNotesAr": "ربط التحديث الهوائي الدائم بمستودع GitHub الرسمي (abdullahalketbim/n6-ota)",
-  "releaseNotesEn": "Connected permanent GitHub OTA hub (abdullahalketbim/n6-ota)",
+  "latestVersionCode": 4,
+  "latestVersionName": "1.3",
+  "apkUrl": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.3/N6-WallLauncher-v1.3.apk",
+  "releaseNotesAr": "إضافة خيار تحويل زر Home السفلي تلقائياً إلى N6 WallLauncher مع حفظ حرية العودة للانشر نيسان الأصلي",
+  "releaseNotesEn": "Added smart bottom Home button auto-redirect to N6 WallLauncher with OEM Nissan launcher bypass",
   "launcher": {
-    "version": "1.2",
-    "apk_url": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.2/N6-WallLauncher-v1.2.apk",
-    "notes": "N6 WallLauncher v1.2 — 2.5K + 9 خلفيات + OTA دائم"
+    "version": "1.3",
+    "apk_url": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.3/N6-WallLauncher-v1.3.apk",
+    "notes": "N6 WallLauncher v1.3 — تحويل زر Home السفلي تلقائياً + 2.5K + OTA دائم"
   },
   "translator": {
     "version": "2.9",
@@ -35,9 +35,9 @@
       "id": "n6_wall_launcher",
       "name": "N6 WallLauncher",
       "packageName": "com.abd.n6launcher",
-      "versionCode": 3,
-      "versionName": "1.2",
-      "apkUrl": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.2/N6-WallLauncher-v1.2.apk"
+      "versionCode": 4,
+      "versionName": "1.3",
+      "apkUrl": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.3/N6-WallLauncher-v1.3.apk"
     },
     {
       "id": "abd_n6_translator",
