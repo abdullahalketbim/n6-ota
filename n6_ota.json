@@ -4,6 +4,16 @@
   "apkUrl": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.2/N6-WallLauncher-v1.2.apk",
   "releaseNotesAr": "ربط التحديث الهوائي الدائم بمستودع GitHub الرسمي (abdullahalketbim/n6-ota)",
   "releaseNotesEn": "Connected permanent GitHub OTA hub (abdullahalketbim/n6-ota)",
+  "launcher": {
+    "version": "1.2",
+    "apk_url": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.2/N6-WallLauncher-v1.2.apk",
+    "notes": "N6 WallLauncher v1.2 — 2.5K + 9 خلفيات + OTA دائم"
+  },
+  "translator": {
+    "version": "2.9",
+    "apk_url": "https://github.com/abdullahalketbim/n6-ota/releases/download/abd-n6-v2.9/ABD-N6-v2.9.apk",
+    "notes": "ABD N6 v2.9 — تعريب/إنجليزي + حماية 3D + زر البحث العائم"
+  },
   "wallpapers": [
     {
       "id": "ota_uae_mbz_abudhabi",
