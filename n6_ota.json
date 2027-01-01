@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 5,
-  "latestVersionName": "1.4",
-  "apkUrl": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.4/N6-WallLauncher-v1.4.apk",
-  "releaseNotesAr": "التحجيم التلقائي الذكي لجميع مقاسات شاشات السيارات (14 بوصة و15.6 بوصة 2.5K وغيرها) + تحويل زر Home السفلي",
-  "releaseNotesEn": "Smart Responsive Auto-Scale for all car display sizes (12.3\", 14\", 15.6\" 2.5K) + bottom Home redirect",
+  "latestVersionCode": 6,
+  "latestVersionName": "1.5",
+  "apkUrl": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.5/N6-WallLauncher-v1.5.apk",
+  "releaseNotesAr": "إصلاح زر التطبيقات السفلي (AllAppsActivity) + إصلاح فتح Engineering Mode + اختفاء التطبيقات المحذوفة فوراً + التحجيم التلقائي لجميع الشاشات",
+  "releaseNotesEn": "Fix Nissan bottom AllAppsActivity + Fix Engineering Mode handoff + Instant uninstalled app sync + Responsive Auto-Scale",
   "launcher": {
-    "version": "1.4",
-    "apk_url": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.4/N6-WallLauncher-v1.4.apk",
-    "notes": "N6 WallLauncher v1.4 — تحجيم تلقائي لكل الشاشات (14\" / 15.6\") + تحويل زر Home + OTA دائم"
+    "version": "1.5",
+    "apk_url": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.5/N6-WallLauncher-v1.5.apk",
+    "notes": "N6 WallLauncher v1.5 — إصلاح زر التطبيقات السفلي و Engineering Mode + تحديث فوري للتطبيقات المحذوفة + تحجيم تلقائي لكل الشاشات"
   },
   "translator": {
     "version": "2.9",
@@ -56,9 +56,9 @@
       "id": "n6_wall_launcher",
       "name": "N6 WallLauncher",
       "packageName": "com.abd.n6launcher",
-      "versionCode": 5,
-      "versionName": "1.4",
-      "apkUrl": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.4/N6-WallLauncher-v1.4.apk"
+      "versionCode": 6,
+      "versionName": "1.5",
+      "apkUrl": "https://github.com/abdullahalketbim/n6-ota/releases/download/v1.5/N6-WallLauncher-v1.5.apk"
     },
     {
       "id": "abd_n6_translator",
