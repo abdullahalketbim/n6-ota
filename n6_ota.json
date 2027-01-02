@@ -16,6 +16,13 @@
   },
   "wallpapers": [
     {
+      "id": "uae_zayed_mbz_qahwa_dark",
+      "name": "زايد ومحمد بن زايد — قهوة الأصالة (OTA)",
+      "url": "https://raw.githubusercontent.com/abdullahalketbim/n6-ota/main/wallpapers/uae_zayed_mbz_qahwa_dark_2560x1440.jpg",
+      "thumb": "https://raw.githubusercontent.com/abdullahalketbim/n6-ota/main/wallpapers/uae_zayed_mbz_qahwa_dark_2560x1440.jpg",
+      "category": "UAE Dark"
+    },
+    {
       "id": "ota_nissan_n6_desert_frame_dark",
       "titleAr": "نيسان N6 — برواز الصحراء الليلي (OTA)",
       "titleEn": "Nissan N6 — Emirati Night Desert Frame (OTA)",
