@@ -16,11 +16,11 @@
   },
   "wallpapers": [
     {
-      "id": "uae_zayed_mbz_qahwa_dark",
-      "name": "زايد ومحمد بن زايد — قهوة الأصالة (OTA)",
-      "url": "https://raw.githubusercontent.com/abdullahalketbim/n6-ota/main/wallpapers/uae_zayed_mbz_qahwa_dark_2560x1440.jpg",
-      "thumb": "https://raw.githubusercontent.com/abdullahalketbim/n6-ota/main/wallpapers/uae_zayed_mbz_qahwa_dark_2560x1440.jpg",
-      "category": "UAE Dark"
+      "id": "ota_uae_zayed_mbz_qahwa_dark",
+      "titleAr": "زايد ومحمد بن زايد — قهوة الأصالة (OTA)",
+      "titleEn": "Zayed & MBZ — UAE Heritage Coffee Dark (OTA)",
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/abdullahalketbim/n6-ota/main/wallpapers/uae_zayed_mbz_qahwa_dark_2560x1440.jpg"
     },
     {
       "id": "ota_nissan_n6_desert_frame_dark",
